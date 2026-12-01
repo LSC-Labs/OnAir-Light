@@ -1,6 +1,5 @@
 {
-
-    "Clients":{
+    "Clients": {
         "legend": "Available clients",
         "desc": "Download and install the client for your operating system.<br/>As most of the clients are signed, you can use and install the certificates first.",
         "Certs": {
@@ -11,15 +10,28 @@
             "inter": "Intermediate Cert"
         },
         "html": [
-            "The available client software can be found on the download page.<br/>The software is available for Windows, Linux and MacOS - (under construction).",
-            "<br/><br/>For Windows, there are several different versions available: One click deploy (MS) and portable versions for .Net and Net Framework.",
+            "The clients are available as separate projects on GitHub:",
             "<ul>",
-            "<li>The one click deploy version is the easiest way to install the software, but it is not the most secure way to do it.",
-            "<br/>To minimize this risk, this versions are signed, so you can use them without worry about.</li>",
-            "<li>The portable versions are a good option if you want to use the software on a USB stick or if you don't want to change the target system.</li>",
+            "<li><b>OnAirNotifier</b> for Windows</li>",
+            "<li><b>OnAirNotifierMac</b> for MacOS</li>",
+            "</ul>",
+            "You will find the latest versions in the \"Releases\" section of each GitHub page.",
+            "<br/><br/>For Windows, the following variants are available:",
+            "<ul>",
+            "<li><b>One click deploy (MS)</b> - the easiest way to install the software, it keeps itself up to date.",
+            "<br/>Requires the .Net 10 LTS runtime.",
+            "<br/>To minimize the risk, this version is signed.<br/>",
+            "The installation runs in user context and needs no administrative rights.</li>",
+            "<li><b>Portable versions (ZIP)</b> - a good option if you want to use the software on a USB stick or if you don't want to change the target system:",
+            "<ul>",
+            "<li>Standalone - runs on its own, no .Net installation required.</li>",
+            "<li>Framework dependent - smaller, requires the .Net 10 LTS runtime.</li>",
+            "</ul></li>",
             "</ul>"
         ],
         "page": "Clients",
-        "downloadLink": "Clients download page"
+        "windows": "Windows client (OnAirNotifier)",
+        "mac": "MacOS client (OnAirNotifierMac)",
+        "oneClick": "Windows one click deploy"
     }
 }
